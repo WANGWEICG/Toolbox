@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T02:05:33+00:00",
+  "updated_at": "2026-11-29T10:25:48+00:00",
   "stocks": {
     "0050": {
       "name": "元大台灣50",
@@ -13,23 +13,23 @@
     }
   },
   "fx": {
-    "TWD_CNY": 0.20186,
-    "TWD_EUR": 0.027651,
-    "TWD_GBP": 0.023104,
-    "TWD_JPY": 4.8351,
-    "TWD_PHP": 1.9326,
-    "TWD_USD": 0.030329,
-    "USD_TWD": 32.971743216063835
+    "TWD_CNY": 0.2018,
+    "TWD_EUR": 0.027649,
+    "TWD_GBP": 0.023099,
+    "TWD_JPY": 4.8354,
+    "TWD_PHP": 1.9324,
+    "TWD_USD": 0.030327,
+    "USD_TWD": 32.97391763115376
   },
   "weather": {},
   "fx_dates": {
-    "CNY": "2026-11-28",
-    "EUR": "2026-11-28",
-    "GBP": "2026-11-28",
-    "JPY": "2026-11-28",
-    "PHP": "2026-11-28",
-    "USD": "2026-11-28"
+    "CNY": "2026-11-29",
+    "EUR": "2026-11-29",
+    "GBP": "2026-11-29",
+    "JPY": "2026-11-29",
+    "PHP": "2026-11-29",
+    "USD": "2026-11-29"
   },
-  "fx_date": "2026-11-28",
-  "weather_error": "HTTP Error 500: Internal Server Error"
+  "fx_date": "2026-11-29",
+  "weather_error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
 }
