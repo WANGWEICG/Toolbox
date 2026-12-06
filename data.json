@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T19:15:35+00:00",
+  "updated_at": "2026-12-06T01:41:26+00:00",
   "stocks": {
     "0050": {
       "name": "元大台灣50",
@@ -13,17 +13,17 @@
     }
   },
   "fx": {
-    "TWD_CNY": 0.20182,
-    "TWD_EUR": 0.028004,
-    "TWD_GBP": 0.023352,
-    "TWD_JPY": 4.8749,
-    "TWD_PHP": 1.9407,
-    "TWD_USD": 0.030307,
-    "USD_TWD": 32.995677566238825
+    "TWD_CNY": 0.20186,
+    "TWD_EUR": 0.028011,
+    "TWD_GBP": 0.023358,
+    "TWD_JPY": 4.8761,
+    "TWD_PHP": 1.941,
+    "TWD_USD": 0.030312,
+    "USD_TWD": 32.99023489047242
   },
   "weather": {
-    "temperature": 27.0,
-    "apparent": 28.2,
+    "temperature": 29.2,
+    "apparent": 29.9,
     "description": "多雲"
   },
   "fx_dates": {
