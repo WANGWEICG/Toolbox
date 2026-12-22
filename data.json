@@ -1,38 +1,22 @@
 {
-  "updated_at": "2026-12-21T18:59:01+00:00",
+  "updated_at": "2026-12-22T01:27:08+00:00",
   "stocks": {
     "0050": {
       "name": "元大台灣50",
-      "close": 90.0,
-      "change": 0.05
+      "close": 93.15,
+      "change": 3.15
     },
     "0056": {
       "name": "元大高股息",
-      "close": 44.97,
-      "change": -0.34
+      "close": 45.92,
+      "change": 0.95
     }
   },
-  "fx": {
-    "TWD_CNY": 0.20252,
-    "TWD_EUR": 0.028236,
-    "TWD_GBP": 0.023629,
-    "TWD_JPY": 4.8887,
-    "TWD_PHP": 1.9408,
-    "TWD_USD": 0.03023,
-    "USD_TWD": 33.079722130334105
-  },
+  "fx": {},
   "weather": {
-    "temperature": 16.3,
-    "apparent": 16.1,
+    "temperature": 20.4,
+    "apparent": 20.7,
     "description": "晴朗"
   },
-  "fx_dates": {
-    "CNY": "2026-12-21",
-    "EUR": "2026-12-21",
-    "GBP": "2026-12-21",
-    "JPY": "2026-12-21",
-    "PHP": "2026-12-21",
-    "USD": "2026-12-21"
-  },
-  "fx_date": "2026-12-21"
+  "fx_error": "The read operation timed out"
 }
