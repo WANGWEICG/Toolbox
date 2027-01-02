@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T06:20:58+00:00",
+  "updated_at": "2027-01-02T14:30:00+00:00",
   "stocks": {
     "0050": {
       "name": "元大台灣50",
@@ -22,9 +22,9 @@
     "USD_TWD": 33.09285856112251
   },
   "weather": {
-    "temperature": 22.6,
-    "apparent": 20.2,
-    "description": "晴朗"
+    "temperature": 15.7,
+    "apparent": 13.5,
+    "description": "晴時多雲"
   },
   "fx_dates": {
     "CNY": "2027-01-02",
